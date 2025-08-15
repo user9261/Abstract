@@ -1,13 +1,13 @@
-﻿using PolymorphismSamples.Properties;
+﻿using Abstract.Properties;
 using System;
 using System.Collections.Generic;
 using System.Linq;
 using System.Text;
 using System.Threading.Tasks;
 
-namespace PolymorphismSamples
+namespace Abstract
 {
-    internal class Animal
+    internal abstract class Animal
     {
         // すべての動物クッキーに共通している値を定義します。
         public string Color { get; set; } = "茶";          // 色のプロパティ
@@ -15,14 +15,8 @@ namespace PolymorphismSamples
         public string Flavor { get; set; } = "チョコレート"; // 味のプロパティ
 
         // 動物の鳴き声
-        public virtual Image Sing()
-        {
-            return Resources.AnimalCookieSing;
-        }
+        public abstract Image Sing();
 
-        public virtual Image Reset()
-        {
-            return Resources.AnimalCookie;
-        }
+        public abstract Image Reset();  
     }
 }

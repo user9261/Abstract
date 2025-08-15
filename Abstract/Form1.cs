@@ -1,4 +1,4 @@
-namespace PolymorphismSamples
+namespace Abstract
 {
     public partial class FormCookie : Form
     {
@@ -12,6 +12,7 @@ namespace PolymorphismSamples
         // 動物クッキー.鳴く() の実装 
         private void ButtonSing_Click(object sender, EventArgs e)
         {
+            animalCookie = new Animal
             animalCookie = new Dog();                     // Dogクラスのインスタンスを設定
             PictureBoxDog.Image = animalCookie.Sing();    //　犬クッキーの裏側の画像を設定
             animalCookie = new Cat();

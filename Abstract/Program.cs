@@ -1,4 +1,6 @@
-namespace PolymorphismSamples
+using Abstract;
+
+namespace Abstract
 {
     internal static class Program
     {

@@ -1,4 +1,4 @@
-﻿namespace PolymorphismSamples
+﻿namespace Abstract
 {
     partial class FormCookie
     {

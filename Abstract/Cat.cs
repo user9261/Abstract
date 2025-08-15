@@ -1,11 +1,11 @@
-﻿using PolymorphismSamples.Properties;
+﻿using Abstract.Properties;
 using System;
 using System.Collections.Generic;
 using System.Linq;
 using System.Text;
 using System.Threading.Tasks;
 
-namespace PolymorphismSamples
+namespace Abstract
 {
     internal class Cat : Animal    // Animalクラスを継承
     {
